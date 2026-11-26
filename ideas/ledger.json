@@ -358,7 +358,8 @@
    "kill_attempts_survived": 2,
    "brief": "ideas/briefs/0011-dod-autonomy-assurance-harness.md",
    "revalidation": "2026-07-25 first re-check since 06-18: SURVIVES, and the why-now materially STRENGTHENED - this is the run's biggest held-book upgrade. The FY2026 defense budget gives AI and autonomous systems a $13.4B standalone budget line for the first time ever (RDT&E Defense-Wide is $35.2B), and the Pentagon's AI Acceleration Strategy (2026-01-09) directs the department to become an 'AI-first' warfighting force through seven Pace-Setting Projects. Critically, DoD is now funding the exact capability rather than merely wanting it: DTE&A has funded researchers to build a framework for structuring and executing assurance cases for autonomous systems and to work out the TEV&V implications, and there is a live DoD SBIR topic 'Runtime Assured Autonomy for AI-Driven Unmanned Platforms' ($250k Phase I / $2M Phase II). Novelty caution: the SBIR route invites many small entrants and FFRDCs plus the primes (Anduril ~$28B, Shield AI ~$5B) do their own T&E, but independence from the system builder is the structural requirement no prime can satisfy. Status new->watching; brief written this run (0011). | 2026-07-28 note (no re-check run; incidental signal): the why-now hardened again on two dated fronts. YC's Fall 2026 RFS (applications closed 2026-07-27) carries 'The Future of American Defense' authored by the sitting US Secretary of the Army - the first time a serving service secretary has written a YC request - which puts defense autonomy at the centre of the batch the operator would apply to. Separately, the 2026-07-20 executive order 'Securing America's Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials' confirms defense-industrial policy is still escalating at EO level. Novelty caution unchanged and now slightly worse: a YC RFS naming defense guarantees Fall-2026 entrants aimed at this area. | 2026-08-06 note (no re-check run; incidental signal): the 2026 Iran war - outbreak 2026-02-28, Strait of Hormuz closed 2026-03-04, an Iranian strike on Ras Laffan removing ~17% of Qatar's LNG export capacity, and what the IEA calls the largest supply disruption in the history of the global oil market - is the first state-on-state war of the frontier-AI era and will pull hard on autonomous-systems fielding decisions and their assurance gates. Directionally supportive of the why-now; novelty caution from the 2026-07-28 note (YC Fall 2026 RFS naming defense, plus the SBIR route inviting many small entrants) is unchanged.",
-   "rubric_version": 2
+   "rubric_version": 2,
+   "recheck_2026-11-26": "New adjacent evidence, status unchanged. Agon (London) raised a 70M dollar Series A at 450M dollars (Northzone; first joint deal of the UK Sovereign AI Fund and NSSIF, reported 2026-11-23) to build simulated battlefields where defence AI is trained and tested. No customers are disclosed. It confirms buyer interest in pre-deployment testing of military autonomy, but it is a European training-environment vendor, not an independent DoD assurance seat. Watch whether it moves into US test and evaluation."
   },
   {
    "id": "ts-0033",
@@ -7957,6 +7958,117 @@
    "trigger": "Reporting backlogs against cancer waiting-time targets.",
    "kill_test": "Occupancy",
    "kill_reason": "Killed by occupancy. Hexarad, a physician-founded UK teleradiology firm, is already AI-enabled: NHS England expanded its OptiRad rollout in July 2026, and one trust reports 12% more reporting output and 18% faster turnaround. Medica, Everlight and 4ways hold the outsourcing frameworks, and the government is funding AI 'second reader' tools for every trust by 2029. The AI-plus-practice seat in the UK is held.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0649",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "AI-native residential real-estate law firm for Ontario, where a lawyer must close every home purchase, sale and refinance: Alecto's conveyancing model rebuilt for Law Society of Ontario rules, Teraview e-registration and Canadian title insurance.",
+   "source_pattern": "Alecto (London): 20M dollar seed led by Insight Partners with Mishcon de Reya participating (announced 2026-11-16/17). It is an AI-native regulated law firm, starting with residential conveyancing, and reports 8M dollars of annualised revenue eight months after its September 2025 founding (company-reported). Cluster: Keith (2M pound seed, AI-first conveyancing firm, targets 80% automation and 500 files per fee-earner) and Conveyd (2.5M pound seed) in the UK, plus Finch in US personal-injury pre-litigation (20M dollar Series A, Redpoint; reportedly raising 85M dollars per an SEC filing, 2026-11-18). Mechanism: a licensed firm holds the client's legal matter and uses frontier document reasoning to do most of the file work, so each lawyer runs several times the usual caseload at a flat fee.",
+   "wedge": "Attempted: geography and regulatory posture. Ontario closings need LSO-licensed lawyers, Teraview e-registration and the Canadian lender and title-insurance stack (FCT, Stewart, TitlePLUS). Alecto is UK-regulated.",
+   "buyer": "Ontario home buyers, sellers and refinancing owners, reached through realtors and mortgage brokers.",
+   "trigger": "An accepted offer or mortgage approval.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by occupancy. Ownright (formerly Doormat; 4.5M Canadian dollar seed, 1,000+ Ontario transactions, in-house lawyers under a partner firm) and Philer AI (approved by the Law Society of Ontario's Access to Innovation sandbox in September 2024 to sell AI-driven real-estate legal services direct to consumers, 899 dollar flat fee) already hold the AI-enabled Ontario closing seat. Canada's fee pool is also small for a 1bn dollar path.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0650",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "AI-native title-verification practice for Indian home-loan and loan-against-property lenders: read 30-year chains of vernacular sale deeds, encumbrance certificates and revenue records and issue the advocate's legal-scrutiny report that lenders now buy from empanelled local lawyers.",
+   "source_pattern": "Alecto (London): 20M dollar seed led by Insight Partners with Mishcon de Reya participating (announced 2026-11-16/17). It is an AI-native regulated law firm, starting with residential conveyancing, and reports 8M dollars of annualised revenue eight months after its September 2025 founding (company-reported). Cluster: Keith (2M pound seed, AI-first conveyancing firm, targets 80% automation and 500 files per fee-earner) and Conveyd (2.5M pound seed) in the UK, plus Finch in US personal-injury pre-litigation (20M dollar Series A, Redpoint; reportedly raising 85M dollars per an SEC filing, 2026-11-18). Mechanism: a licensed firm holds the client's legal matter and uses frontier document reasoning to do most of the file work, so each lawyer runs several times the usual caseload at a flat fee.",
+   "wedge": "Attempted: geography and data model. Indian title lives in state-specific, multilingual, often scanned land records. A UK firm's models and regulatory posture do not transfer.",
+   "buyer": "Credit and legal heads at Indian housing-finance companies, banks and NBFCs.",
+   "trigger": "Each secured loan file needing legal scrutiny before disbursal.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by occupancy. Landeed (YC; about 16M dollars raised) retrieves records across 24+ states and launched its Terra AI layer in June 2026 for property-backed lending and large-scale title verification with financial institutions. The machine title-search seat for Indian lenders is taken.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0651",
+   "date": "2026-11-26",
+   "status": "new",
+   "summary": "AI-native licensed conveyancing practice for Australia: hold the conveyancer and legal-practice licences in each state, read the contract, vendor disclosure statement, title, council and strata searches by machine, raise requisitions, run AML/CTF Tranche 2 checks and settle on PEXA, so each licensed conveyancer runs several times the usual number of files at a flat fee. Later, add the mortgage, wills and estate work that follows from owning the home-buyer relationship.",
+   "source_pattern": "Alecto (London): 20M dollar seed led by Insight Partners with Mishcon de Reya participating (announced 2026-11-16/17). It is an AI-native regulated law firm, starting with residential conveyancing, and reports 8M dollars of annualised revenue eight months after its September 2025 founding (company-reported). Cluster: Keith (2M pound seed, AI-first conveyancing firm, targets 80% automation and 500 files per fee-earner) and Conveyd (2.5M pound seed) in the UK, plus Finch in US personal-injury pre-litigation (20M dollar Series A, Redpoint; reportedly raising 85M dollars per an SEC filing, 2026-11-18). Mechanism: a licensed firm holds the client's legal matter and uses frontier document reasoning to do most of the file work, so each lawyer runs several times the usual caseload at a flat fee.",
+   "cross": {
+    "ai_signal": "Frontier document models can now read Australia's state-specific conveyancing paper (NSW contracts and section 10.7 planning certificates, Victorian section 32 vendor statements, strata reports, Torrens title searches, Qld disclosure statements) and draft the advice, requisitions and settlement figures. In the UK, Keith targets 80% automation of the same file work.",
+    "structural_signal": "Australia's AML/CTF Tranche 2 regime made conveyancers, lawyers and real-estate agents reporting entities from 1 July 2026: AUSTRAC enrolment, a compliance officer, a written AML/CTF programme and customer due diligence on every file, with fines of up to 200,000 dollars cited for small firms. That is a fixed-cost shock for a market of small, owner-run practices. Searches found no AI-native conveyancing firm in Australia, only tech-enabled flat-fee firms (Settle Easy at 880 Australian dollars, ConvX, Titlespace, Bond Property Lawyers). Bond pitches a 2.2bn Australian dollar fragmented market with 1.4M+ transactions a year."
+   },
+   "wedge": "Two blocks. (1) Against the AI-native leaders (Alecto, Keith, Conveyd): geography plus regulatory posture. Australia needs a separately licensed practice in each jurisdiction: licensed conveyancers in NSW, Victoria, SA and WA, and solicitors only in Queensland. It also needs PEXA subscriber certification, AUSTRAC enrolment, and state-specific contract, disclosure and duty models. That is a new firm, not a localisation. Alecto's stated 2027 international plan does not name Australia. (2) Against the local platforms that could do it fastest (PEXA, InfoTrack, LEAP, Smokeball, GlobalX): channel conflict. Their paying customers are the conveyancing firms. Becoming a conveyancer means competing with their own subscriber base, and PEXA has just shut down an adjacent business. The crossable part: a well-funded UK leader could build the Australian practice in two to four quarters, so the wedge is a time-and-licence lead, not a wall.",
+   "buyer": "Australian home buyers and sellers (and refinancers), reached through real-estate agencies, buyers' agents and direct online. Each side of a sale hires its own conveyancer.",
+   "trigger": "Listing a property for sale, or a contract going unconditional. Also small conveyancing practices deciding whether to absorb Tranche 2 compliance or sell their book.",
+   "expansion": "Beachhead: residential conveyancing in NSW and Victoria, which hold most transactions. Then all states, and roll-ups of small practices that are selling because of Tranche 2 costs. Then the adjacent money and legal flows the conveyancer sees first: mortgage broking and refinancing (broker commissions are a multi-billion-dollar pool, and the Alecto founder previously built mortgage lender Gen H), wills, estates and family-law property settlements, and SMSF and investor portfolios. Then other Torrens-title markets (New Zealand, Singapore). The 2.2bn Australian dollar fee pool alone supports a multi-hundred-million-dollar revenue firm at AI-native margins.",
+   "kill_attempts_survived": 3,
+   "kill_check": {
+    "config_change": "Survives, narrowly. No AI-native leader can serve Australia by flipping a setting: it needs per-state licences, PEXA certification, AUSTRAC enrolment and new document models. The local platforms face channel conflict. Score 3: a well-funded leader could cross it in a few quarters.",
+    "occupancy": "Survives. Searches for AI-native, AI-powered and online conveyancing in Australia found tech-enabled flat-fee firms (Settle Easy, ConvX, Titlespace, Bond Property Lawyers) and AI tools sold to firms (LEAP, Smokeball, Actionstep, Quillio, NeoMind), but no firm where AI does the file work and the firm holds the licence. Caveat: Australian legal-tech trade press was not exhaustively searched.",
+    "segment_viability": "Survives. Buyers are reached through agencies and buyers' agents, which already refer conveyancers; small practices are reachable through the Australian Institute of Conveyancers state divisions. The 1bn dollar path depends on expanding into mortgages and other legal work, not on conveyancing fees alone."
+   },
+   "scores": {
+    "wedge_durability": 3,
+    "pattern_strength": 4,
+    "market_venture_scale": 4,
+    "defensibility": 3,
+    "yc_fit": 4,
+    "founder_fit": 4,
+    "composite": 3.7
+   },
+   "biggest_risk": "Incumbent conveyancers adopt LEAP and Smokeball's embedded AI fast enough that the AI-native cost advantage shrinks to a price war against Settle Easy-style flat-fee firms. Or Alecto picks Australia for its 2027 launch.",
+   "brief": "ideas/briefs/0037-ai-native-australian-conveyancing-practice.md",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0652",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "Firm-knowledge layer for engineering and architecture consultancies: search and reuse decades of past proposals, calculations, drawings and project lessons when bidding and designing.",
+   "source_pattern": "Verra (US): 5M dollar seed led by Kearny Jackson with a16z Speedrun (2026-11-24). Seven-figure revenue within months of launch; close to 90% of onboarded Berkeley Research Group consultants use it weekly (company-reported). Mechanism: models make a professional firm's archive of past work product searchable and reusable inside live engagements.",
+   "wedge": "Attempted: data model. AEC archives are drawings, models and calculations rather than slide decks.",
+   "buyer": "Principals and proposal leads at mid-size engineering and architecture firms.",
+   "trigger": "A large bid or RFP.",
+   "kill_test": "Config change",
+   "kill_reason": "Killed by config change (reasoned). Serving AEC firms is a set of connectors (project file shares, Revit and CAD metadata, Deltek and Unanet) on top of the same retrieval product. Verra, Glean and Microsoft Copilot can add those, and AEC-specific search tools already exist. There is no structural block.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0653",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "Autonomous cost-and-performance tuning for GPU training and inference jobs at mid-market AI teams: agents choose instance types, batch sizes, parallelism and scheduling against a budget target.",
+   "source_pattern": "Zipher (Israel): 53M dollars combined seed and Series A led by TLV Partners (2026-11-24). Named customer Hertz cut compute costs 25-40% by workload. Mechanism: agents take over resource allocation and scheduling for data jobs against a cost and performance target the customer sets.",
+   "wedge": "Attempted: adjacent workload (GPU instead of Spark and data jobs).",
+   "buyer": "Platform-engineering leads at companies spending 1-20M dollars a year on GPUs.",
+   "trigger": "A GPU bill overrun.",
+   "kill_test": "Config change + occupancy",
+   "kill_reason": "Killed by config change and occupancy (reasoned). Moving from data jobs to GPU jobs is a roadmap item for Zipher, not a second company. CAST AI, the cloud providers' own autoscalers and inference platforms already compete for the GPU cost-tuning job.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0654",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "Duet's practice-ownership platform for other non-physician clinicians (independent physical therapists, certified registered nurse anaesthetists, psychiatric nurse practitioners): credentialing, payer contracting, billing and compliance so a clinician can own their practice.",
+   "source_pattern": "Duet: 15M dollar Series A led by Kairos (22.5M dollars total, reported 2026-11-25). Supports 130+ nurse practitioner-owned primary-care clinics across 21 states. Mechanism: a tech-and-operations platform lets a non-physician clinician own and run an independent practice.",
+   "wedge": "Attempted: adjacent buyer (different clinician licence).",
+   "buyer": "Clinicians leaving employment to open their own practice.",
+   "trigger": "State full-practice authority, or leaving a hospital or a PE-owned group.",
+   "kill_test": "AI-native gate + config change",
+   "kill_reason": "Killed by the AI-native gate and config change (reasoned). The product is a management-services organisation with software, and AI is a feature rather than the product. Other clinician types are a playbook extension for Duet, and established physical-therapy and behavioural-health platforms already serve them.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0655",
+   "date": "2026-11-26",
+   "status": "killed",
+   "summary": "AI-native plaintiffs' firm for US fee-shifting consumer claims (lemon law, auto-dealer fraud, consumer-credit and debt-collection violations): agents run intake, evidence gathering and demand packages, and lawyers sign.",
+   "source_pattern": "Alecto (London): 20M dollar seed led by Insight Partners with Mishcon de Reya participating (announced 2026-11-16/17). It is an AI-native regulated law firm, starting with residential conveyancing, and reports 8M dollars of annualised revenue eight months after its September 2025 founding (company-reported). Cluster: Keith (2M pound seed, AI-first conveyancing firm, targets 80% automation and 500 files per fee-earner) and Conveyd (2.5M pound seed) in the UK, plus Finch in US personal-injury pre-litigation (20M dollar Series A, Redpoint; reportedly raising 85M dollars per an SEC filing, 2026-11-18). Mechanism: a licensed firm holds the client's legal matter and uses frontier document reasoning to do most of the file work, so each lawyer runs several times the usual caseload at a flat fee.",
+   "wedge": "Attempted: adjacent practice area. Fee-shifting statutes make small claims economic once the file work is automated.",
+   "buyer": "Consumers with a defective car or an unlawful collection.",
+   "trigger": "A failed repair or a collection letter.",
+   "kill_test": "Config change",
+   "kill_reason": "Killed by config change (reasoned). Finch says it is expanding from personal injury into new consumer practice areas, and EvenUp and Eve already serve plaintiffs' firms across case types. Moving to lemon law is a practice-area extension on the same intake and demand engine.",
    "rubric_version": 3
   }
  ]
