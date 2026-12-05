@@ -8422,6 +8422,84 @@
    "date": "2026-12-04",
    "status": "killed",
    "rubric_version": 3
+  },
+  {
+   "id": "ts-0683",
+   "summary": "Pangram's detector pointed at scholarly publishing: an AI-text and paper-mill screening service sold to journal publishers and conferences for submissions and peer reviews.",
+   "source_pattern": "Pangram (New York): 50M dollar Series A led by Andreessen Horowitz (announced 2026-12-03, reported 250M dollar valuation), about four months after a 9M dollar round led by Menlo (2026-07-29). Used by AACR on 10 journals and by NeurIPS to screen submissions. Mechanism: a classifier trained on paired human and model writing that flags AI-generated text at near-zero false-positive rates.",
+   "wedge": "Attempted: data model (manuscript and reviewer workflow integrations).",
+   "buyer": "Research-integrity teams at journal publishers and conference chairs.",
+   "trigger": "A retraction wave or a disclosure-policy breach found after publication.",
+   "kill_test": "Config-change",
+   "kill_reason": "Killed by the config-change test. Pangram already serves this buyer: AACR ran it across 10 journals (23% of abstracts flagged) and NeurIPS rejected 18% of one track's submissions after screening with it. Nothing structural stops the leader.",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0684",
+   "summary": "Pangram's mechanism pointed at insurance claims: detect AI-fabricated invoices, receipts, medical records and photos submitted with claims, sold to carriers' special investigation units.",
+   "source_pattern": "Pangram (New York): 50M dollar Series A led by Andreessen Horowitz (announced 2026-12-03, reported 250M dollar valuation), about four months after a 9M dollar round led by Menlo (2026-07-29). Used by AACR on 10 journals and by NeurIPS to screen submissions. Mechanism: a classifier trained on paired human and model writing that flags AI-generated text at near-zero false-positive rates.",
+   "wedge": "Attempted: data model (multimodal documents, claim-system integrations, special-investigation-unit workflow).",
+   "buyer": "Heads of special investigation units at personal-lines and health carriers.",
+   "trigger": "A spike in generated-document fraud found after payment.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by the occupancy test. Veridox raised a seed round this week specifically for AI fraud detection in insurance and is expanding into Canada and Europe. Document-forensics vendors already sell generated-document detection to insurers and lenders. They were not re-verified this run (Resistant AI and Inscribe are examples).",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0685",
+   "summary": "Margin recovery from the other side of the table: agents that validate GPO chargebacks, rebate-tier eligibility and duplicate claims for medical-device and med-surg manufacturers, paid on recovered revenue.",
+   "source_pattern": "Hospital margin-recovery cluster: Midstream Health (20M dollar Series A), an unnamed New York startup (7M dollar seed led by Flare Capital, 2026-12-03, Emory Healthcare as partner, found 1.2M dollars of unpaid supplier rebates), SpendRule (2M dollars), Clarium (27M dollar Series A), MK1/astrix (YC). Mechanism: agents read a health system's contracts and its purchase and payment data and recover rebates, price errors and underpayments owed to it.",
+   "wedge": "Channel conflict: the hospital-side recovery startups take money from suppliers, so they cannot also sell to them. This block is real.",
+   "buyer": "VP of contracts and trade at mid-size medical-device manufacturers.",
+   "trigger": "An audit or a quarter where chargebacks and admin fees grow faster than revenue.",
+   "kill_test": "Occupancy + Config-change",
+   "kill_reason": "Killed by occupancy and config change. The channel-conflict wedge holds against the hospital-side leaders, but the supplier side already has its own incumbents. IMA360 and incentX sell chargeback validation, GPO tier tracking and duplicate checks to device makers, and Model N and Vistex own the revenue-management system of record. Adding agents to that system is a feature for them, not a second product.",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0686",
+   "summary": "Covera's mechanism delivered by a licensed operator in a different data model: an AI-native federal crop-insurance agency that runs acreage and production reporting from machine and satellite data.",
+   "source_pattern": "Covera (YC Fall 2026): founder-reported 641K dollars of ARR four months in, growing 30% week over week, 90+ broker customers. Mechanism: agents enter one risk into many carrier portals, compare the quotes and write the result back to the agency's management system.",
+   "wedge": "Attempted: data model and regulatory posture (USDA Risk Management Agency rules, Approved Insurance Provider systems, acreage and yield records).",
+   "buyer": "Row-crop farmers and the rural agencies that write multi-peril crop insurance.",
+   "trigger": "The acreage-reporting deadline each season.",
+   "kill_test": "Occupancy + Segment-viability",
+   "kill_reason": "Killed by occupancy and segment viability. Insure.ag, spun out of Aerobotics, already markets itself as an AI-optimised crop-insurance agency. Farmers Edge, Climate FieldView and ProAg already automate acreage reporting into insurers' systems. Federal crop insurance pays agents through a commission pool fixed by the Standard Reinsurance Agreement, so a $1B path depends on leaving the beachhead almost at once.",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0687",
+   "summary": "Collar's mechanism pointed at the other side of the vote: AI proxy-voting research and recommendations for mid-size asset managers as large managers drop ISS and Glass Lewis.",
+   "source_pattern": "Collar (YC Fall 2026): founder-reported 372K dollars of annualised revenue and 30+ public-company clients about two months in. Mechanism: agents do the investor-relations work for listed companies (investor targeting, earnings-call prep, live meeting prompts).",
+   "wedge": "Channel conflict: an issuer-paid investor-relations firm cannot credibly advise investors on how to vote. This holds against Collar.",
+   "buyer": "Stewardship and proxy-voting heads at 10-200bn dollar asset managers.",
+   "trigger": "Glass Lewis ending its benchmark policy in 2027, and the executive-order review of proxy advisers.",
+   "kill_test": "Config-change",
+   "kill_reason": "Killed by the config-change test, aimed at the right leader. On the investor side the leaders are ISS and Glass Lewis, and both have already moved. ISS launched AI research with recommendations tailored to each investor's own policy in April 2026, and Glass Lewis is moving to client-specific recommendations in 2027. Large managers (JPMorgan Proxy IQ, Wells Fargo) build in-house. The issuer-side twin was already killed as ts-0552.",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0688",
+   "summary": "Decent's mechanism as a licensed operator: an AI-native small-business benefits brokerage that moves small employers off group plans to individual-coverage arrangements (ICHRA) as 2027 group renewals spike.",
+   "source_pattern": "Decent (YC Fall 2026): founder-reported 610K dollars of annualised revenue, 30 clients in 60 days. Mechanism: agents compare health plans for small employers and run the work from quote to insurance card.",
+   "wedge": "Attempted: regulatory posture (licensed broker of record) plus a different product (ICHRA instead of group plans).",
+   "buyer": "Owners of 5-50 employee businesses facing large 2027 group-plan increases.",
+   "trigger": "The 2027 renewal notice.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by the occupancy test on the first search. Corridor launched in September 2026 with 25M dollars led by Bain Capital Ventures as an AI-native small-business benefits brokerage with licensed advisers. Thatch (raised 108M dollars), Venteur, SureCo and Remodel Health hold ICHRA. Decent itself sells to the same employers. ts-0441 (small-group plan) was an earlier kill nearby.",
+   "date": "2026-12-05",
+   "status": "killed",
+   "rubric_version": 3
   }
  ]
 }
