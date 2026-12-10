@@ -8604,6 +8604,97 @@
    "date": "2026-12-08",
    "status": "killed",
    "rubric_version": 3
+  },
+  {
+   "id": "ts-0697",
+   "summary": "Rogo's mechanism pointed at corporate development teams at mid-cap companies: agents screen acquisition targets, build models and work through data rooms so the company can run M&A in-house with fewer bankers.",
+   "source_pattern": "Rogo (New York): 400M dollar Series E at 3.75bn dollars co-led by Bessemer and General Catalyst (2026-12-10). Annual recurring revenue passed 100M dollars, up almost sixfold this year (first 10M dollars took about four years, the next 90M dollars took 14 months). 500+ institutions, 60,000+ seats, seven of the eight largest global investment banks. Earlier investors include Barclays, Citi, Societe Generale and MUFG. Mechanism: agents do junior-banker work (deal screening, drafting confidential information memoranda, buyer outreach, data-room review), sold per seat with forward-deployed former bankers.",
+   "wedge": "Attempted: channel conflict. Rogo's bank customers and investors sell advisory to these same corporates.",
+   "buyer": "Head of corporate development at a 500M to 5bn dollar revenue company.",
+   "trigger": "A board-approved acquisition strategy or a live target.",
+   "kill_test": "Config-change",
+   "kill_reason": "Killed by the config-change test without needing a search. The workflow (screening, modelling, data rooms) is the one Rogo already sells per seat. Corporates still hire banks to execute deals, so selling seats to corporate development teams doesn't threaten Rogo's bank customers. It's a sales hire, not a second product. Hebbia and others already sell the same analysis to corporate development teams.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0698",
+   "summary": "AI-native licensed placement agent for emerging fund managers (Fund I to III, under 250M dollars): build the limited-partner target list, the due-diligence questionnaire and data room, run the outreach, and take the fee that traditional placement agents won't for small funds.",
+   "source_pattern": "Rogo (New York): 400M dollar Series E at 3.75bn dollars co-led by Bessemer and General Catalyst (2026-12-10). Annual recurring revenue passed 100M dollars, up almost sixfold this year (first 10M dollars took about four years, the next 90M dollars took 14 months). 500+ institutions, 60,000+ seats, seven of the eight largest global investment banks. Earlier investors include Barclays, Citi, Societe Generale and MUFG. Mechanism: agents do junior-banker work (deal screening, drafting confidential information memoranda, buyer outreach, data-room review), sold per seat with forward-deployed former bankers.",
+   "wedge": "Attempted: sales motion and economics. Placement agents charge 5 to 8% and still decline small funds. Rogo's bank investors run their own fund-placement groups.",
+   "buyer": "General partner of an emerging venture, buyout or credit fund.",
+   "trigger": "Launching a new fund with no institutional limited partners yet.",
+   "kill_test": "Occupancy + segment viability",
+   "kill_reason": "Killed by occupancy. PipelineRoad already positions itself as an AI replacement for the placement agent, sourcing and scoring investors across 30+ data sources and running managed outreach. Fund Momentum targets emerging managers raising Fund I or II. Dakota and many human placement firms also serve this market. The emerging-manager fee pool is small, and the usual advice for funds under 50M dollars is to raise without an agent, which weakens the 1bn dollar path.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0699",
+   "summary": "AI-native issuer-sponsored equity research for US small and micro caps that no analyst covers: the company pays a flat fee and agents produce and maintain disclosed, valuation-driven coverage.",
+   "source_pattern": "Rogo (New York): 400M dollar Series E at 3.75bn dollars co-led by Bessemer and General Catalyst (2026-12-10). Annual recurring revenue passed 100M dollars, up almost sixfold this year (first 10M dollars took about four years, the next 90M dollars took 14 months). 500+ institutions, 60,000+ seats, seven of the eight largest global investment banks. Earlier investors include Barclays, Citi, Societe Generale and MUFG. Mechanism: agents do junior-banker work (deal screening, drafting confidential information memoranda, buyer outreach, data-room review), sold per seat with forward-deployed former bankers. Adjacent: Collar (YC F26, AI investor relations for public companies, founder-reported 372K dollars of annualised revenue).",
+   "wedge": "Attempted: adjacent buyer. The issuer pays, not the asset managers who are Rogo's customers.",
+   "buyer": "CFO or investor-relations lead at an uncovered listed small cap.",
+   "trigger": "Losing analyst coverage, or preparing a capital raise.",
+   "kill_test": "Segment viability + config-change",
+   "kill_reason": "Killed by segment viability. Issuer-sponsored research is a small fee pool, already served by human firms (Riverson Arc, Quantum, Zacks SCR, Noble, Edison), and the only expansion is into full investor relations. Collar (YC F26) already does that with AI for public companies and could add sponsored notes as a feature. It dead-ends well short of 1bn dollars.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0700",
+   "summary": "Nox Metals' AI-native metals service centre rebuilt for Mexico's nearshored factories: AI quoting from drawings and RFQs, automated cut-to-size plants in Monterrey and the Bajio, and IMMEX-aware customs and paperwork.",
+   "source_pattern": "Nox Metals (YC, Detroit): reported Series A of 50M to 64M dollars led by Khosla Ventures (December 2026; a Form D shows 26M dollars sold of a 41M dollar offering), about six months after an 11.5M dollar seed. Reported revenue run rate above 30M dollars about a year after launch, and metal shipped to hundreds of US factories. Mechanism: an automated metals supplier whose software quotes, plans and runs cut-to-size production faster than legacy service centres. Amount and customer figures are unreconciled across sources.",
+   "wedge": "Attempted: geography. Nox is building US plants (Michigan, Southern California); Mexico needs local plants, Spanish-language sales and IMMEX customs work.",
+   "buyer": "Procurement lead at a nearshored automotive, appliance or electronics plant in northern Mexico.",
+   "trigger": "A new production line ramping in Mexico with US-style lead-time expectations.",
+   "kill_test": "AI-native gate + config-change + occupancy",
+   "kill_reason": "Killed by the AI-native gate first. The customer is buying metal, and AI only improves quoting and scheduling, so the product isn't impossible or radically worse without it. The geography block is also crossable: Nox already opens new plants (Southern California), and a Monterrey plant is the same playbook. Ryerson, Reliance and Kloeckner already run Mexican service centres. Mercai (AI sourcing for steel and polymers in Mexico) and Radii (AI-routed manufacturing in Queretaro) cover the software side.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0701",
+   "summary": "Hercules-style business app builder for regulated life-sciences companies: AI builds internal apps and generates the GxP validation package (requirements, risk assessment, test scripts, traceability) with them, then re-validates on every change.",
+   "source_pattern": "Hercules (San Francisco): 41M dollar Series A led by General Catalyst with Andreessen Horowitz (TechCrunch, 2026-12-09); founder previously sold Fig to Amazon. Mechanism: non-engineers describe the business software they need and AI builds and runs it. Traction figures are founder-reported and unverified.",
+   "wedge": "Attempted: compliance posture. Pharma quality teams won't accept apps that lack a validated development life cycle, a quality management system and a vendor audit.",
+   "buyer": "Head of quality or digital manufacturing at a mid-size pharma, biotech or contract manufacturer.",
+   "trigger": "A backlog of spreadsheet and paper processes that IT can't validate quickly.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by occupancy. Tulip is already a GxP-ready no-code platform with audit trails, e-signatures and pre-validated releases, and its AI Composer (announced 2025) generates apps from PDF procedures. Consultancies (IntuitionLabs and others) sell GAMP 5 and Computer Software Assurance validation packages for those apps. Kneat, ValGenesis and Sware automate validation itself.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0702",
+   "summary": "Oolka's consumer credit agent rebuilt for US small businesses trapped in stacked merchant cash advances: agents read bank data, negotiate with funders and refinance the stack into one term loan.",
+   "source_pattern": "Oolka (Bengaluru): reported to be raising about 45M dollars from Bessemer and Prosus (StartupCorners lists it as a closed Series B on 2026-12-10; earlier reports say talks only), after a 14M dollar Accel-led Series A in April 2026. 2.5M dollars of annual recurring revenue and 6M+ registered users. Mechanism: an agent watches a consumer's loans and credit, flags overpriced debt and negotiates with lenders for them.",
+   "wedge": "Attempted: geography plus buyer. Oolka is an Indian consumer product, and US small-business debt involves different contracts, data and lenders.",
+   "buyer": "Owner of a US restaurant, trucking or retail business with two or more merchant cash advances.",
+   "trigger": "Daily debits exceeding cash flow, or a funder threatening a judgment.",
+   "kill_test": "Occupancy + segment viability",
+   "kill_reason": "Killed by occupancy. Merchant cash advance debt negotiation is a crowded human service (Slate Street, National Capital Negotiators and many law firms). Consolidation lenders already refinance stacks, and Kaaj's AI underwriting sells to the funders themselves. Cambio (YC) already uses AI agents to negotiate debt. The pattern is also weak, since Oolka's round isn't confirmed closed. Debt settlement carries regulatory and reputational drag.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0703",
+   "summary": "AI-native debt advisor for lower-middle-market companies (5M to 50M dollars of EBITDA): agents build the lender package, pick private-credit funds whose mandates fit, run the process and negotiate terms, earning a success fee. Rogo's bank investors' capital-markets desks don't serve this market.",
+   "source_pattern": "Rogo (New York): 400M dollar Series E at 3.75bn dollars co-led by Bessemer and General Catalyst (2026-12-10). Annual recurring revenue passed 100M dollars, up almost sixfold this year (first 10M dollars took about four years, the next 90M dollars took 14 months). 500+ institutions, 60,000+ seats, seven of the eight largest global investment banks. Earlier investors include Barclays, Citi, Societe Generale and MUFG. Mechanism: agents do junior-banker work (deal screening, drafting confidential information memoranda, buyer outreach, data-room review), sold per seat with forward-deployed former bankers.",
+   "wedge": "Attempted: channel conflict plus sales motion. Rogo's bank investors run debt capital markets businesses, and borrowers this size are below their floor.",
+   "buyer": "CFO or owner of a lower-middle-market company.",
+   "trigger": "A loan maturing in 2027, or a sponsor-backed refinancing under AI-repricing pressure on software borrowers.",
+   "kill_test": "Occupancy",
+   "kill_reason": "Killed by occupancy. Arc launched an AI-powered platform for private-market borrowers and says it has ingested 4bn dollars of loan volume (company figure). Forward is an AI-native marketplace matching debt advisors with private credit funds by mandate. Ezra runs lender matching with a deal team for raises above 20M dollars, and Financely offers similar advisory. The lender-matching side of the job is already taken.",
+   "date": "2026-12-10",
+   "status": "killed",
+   "rubric_version": 3
   }
  ]
 }
