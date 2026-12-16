@@ -8799,6 +8799,117 @@
    "date": "2026-12-12",
    "status": "killed",
    "rubric_version": 3
+  },
+  {
+   "id": "ts-0712",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "Conduct's mechanism pointed at Epic hospital estates: map a health system's Epic build (order sets, rules, charge routing, workqueues, reports) and compute the blast radius of an upgrade, a regulatory change or an instance consolidation after a hospital acquisition, so a health system needs far fewer build analysts and consultants.",
+   "source_pattern": "Conduct (Munich/San Francisco): 100M dollar round led by ICONIQ at a 1.35bn dollar valuation (TechCrunch, 2026-12-10), up from 300M dollars post-money at its 60M dollar Series A. Went from a handful of customers to several dozen paying enterprises in 2026, often on multi-million-dollar annual contracts (Rio Tinto, DHL, Daimler Truck, Continental); SAP strategic AI partner. Mechanism: read a company's core-system code, configuration and documentation to map how the business actually runs, then compute which systems a proposed business change touches before anyone writes code.",
+   "wedge": "Attempted: data model plus channel. Conduct parses SAP, Oracle and Salesforce code and is partnered with SAP and BCG; Epic build lives in proprietary Chronicles records behind Epic's customer-only documentation and vendor approval.",
+   "buyer": "CIO and Epic application director at a multi-hospital health system.",
+   "trigger": "An Epic upgrade, a payer or CMS rule change, or an acquisition that brings another hospital onto the system's Epic instance.",
+   "kill_test": "Config change (by the platform owner) + segment viability",
+   "kill_reason": "Killed by the config-change test, applied to Epic rather than Conduct. Epic controls access to build data and production certification, and is shipping AI into its own platform at speed (Agent Factory announced at HIMSS 2026; about 120 AI features offered to customers in August 2026). A build-impact assistant is the most natural next feature for Epic itself, and a startup needs Epic's permission to exist. No dedicated occupant was found, but the platform risk makes the segment unreachable on durable terms.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0713",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "Conduct's mechanism pointed at community-bank and credit-union core conversions: when two institutions merge or one switches core vendor, agents read the old core's product, fee and parameter configuration and rebuild and reconcile it in the new core.",
+   "source_pattern": "Conduct (Munich/San Francisco): 100M dollar round led by ICONIQ at a 1.35bn dollar valuation (TechCrunch, 2026-12-10), up from 300M dollars post-money at its 60M dollar Series A. Went from a handful of customers to several dozen paying enterprises in 2026, often on multi-million-dollar annual contracts (Rio Tinto, DHL, Daimler Truck, Continental); SAP strategic AI partner. Mechanism: read a company's core-system code, configuration and documentation to map how the business actually runs, then compute which systems a proposed business change touches before anyone writes code.",
+   "wedge": "Attempted: sales motion and price point. Conduct sells million-dollar contracts into Fortune 500 ERP estates; a 2bn dollar bank's conversion is a low-six-figure job sold through the core vendor.",
+   "buyer": "COO or conversion project lead at an acquiring community bank or credit union.",
+   "trigger": "Signing a merger or a core-vendor switch, with a conversion date 9-18 months out.",
+   "kill_test": "Occupancy + segment viability",
+   "kill_reason": "Killed by occupancy and segment viability. Thought Machine with AWS, 10x Banking (AI Migrate, with DLT Apps) and Sirma already sell AI-led core migration mapping, and in US community banking the core vendors (Fiserv, Jack Henry, FIS) run conversions themselves and earn the deconversion fees, so they own the trigger moment. Conversions are episodic (a few hundred a year), and no credible path from conversion projects to a 1bn dollar company was found.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0714",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "IFRS 18 transition engine for IFRS-reporting mid-caps: read the chart of accounts, consolidation rules and past filings, remap every line into IFRS 18's operating, investing and financing categories, restate 2026 comparatives and draft the management-defined performance measure reconciliations before the 1 January 2027 effective date.",
+   "source_pattern": "Conduct (Munich/San Francisco): 100M dollar round led by ICONIQ at a 1.35bn dollar valuation (TechCrunch, 2026-12-10), up from 300M dollars post-money at its 60M dollar Series A. Went from a handful of customers to several dozen paying enterprises in 2026, often on multi-million-dollar annual contracts (Rio Tinto, DHL, Daimler Truck, Continental); SAP strategic AI partner. Mechanism: read a company's core-system code, configuration and documentation to map how the business actually runs, then compute which systems a proposed business change touches before anyone writes code. Re-pointed via the 2026-12-12 method note (dated 2027 rules): IFRS 18 applies to annual periods beginning on or after 1 January 2027.",
+   "wedge": "Attempted: adjacent buyer, different trigger (financial reporting rather than ERP modernisation), plus geography (non-US IFRS reporters).",
+   "buyer": "Group financial controller or head of financial reporting at a listed mid-cap IFRS reporter (EU, UK, Australia, Asia).",
+   "trigger": "The 2027 IFRS 18 effective date and the need to re-present 2026 comparatives.",
+   "kill_test": "Config change + segment viability",
+   "kill_reason": "Killed by config change and segment viability. The financial-close platforms these companies already use ship this as a feature (CCH Tagetik AI Automapping into IFRS 18 categories; Oracle Cloud EPM IFRS 18 guidance), and the Big Four sell the transition alongside the audit. It is a one-time transition, so the beachhead does not expand into a 1bn dollar business.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0715",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "AI Clearing's mechanism pointed at clean-energy tax-credit buyers and tax insurers: an independent imagery-based evidence file proving when physical work began and when a solar or wind project was placed in service, for credits bought under the OBBBA begin-construction and end-2027 placed-in-service rules.",
+   "source_pattern": "AI Clearing (Austin/Warsaw): 32M dollar Series B led by Future Energy Ventures (2026-12-15), with several of its largest infrastructure customers co-investing. Company reports roughly sevenfold US growth over two years and a training set of 50M+ objects from 2M+ acres (paid press release, company-reported). Mechanism: multimodal models compare drone, satellite and LiDAR captures with the design and schedule to produce an objective record of what has actually been built.",
+   "wedge": "Attempted: channel conflict. AI Clearing sells to the developers whose claims the credit buyer needs to verify independently.",
+   "buyer": "Tax director at a corporate buyer of transferable credits, or a tax-credit insurer.",
+   "trigger": "Diligence on a 2026-2027 credit purchase whose eligibility rests on beginning-of-construction evidence.",
+   "kill_test": "Segment viability + occupancy",
+   "kill_reason": "Killed by segment viability and occupancy. The window closes with the end-2027 placed-in-service deadline, and a June 2026 district-court ruling vacating IRS Notice 2025-42 reportedly restored the 5% cost safe harbour, which makes physical-work evidence less decisive. Diligence is already held by transfer platforms (Crux), independent engineers (VDE Americas publishes begin-construction technical memos) and tax counsel. Small and closing.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0716",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "Agents that rebuild EU MDR technical documentation and clinical evaluation reports for legacy medical devices racing the 31 December 2027 (high-risk) and 2028 (medium-risk) transition deadlines.",
+   "source_pattern": "Dated-rule approach from the 2026-12-12 method note. Mechanism borrowed from the AI-native regulated-file pattern (Manifest's AI-native law firm, 750M dollar valuation, bought an 18-attorney immigration boutique on 2026-12-02): frontier document reasoning does the file work a licensed professional signs.",
+   "wedge": "Attempted: compliance posture (notified-body-ready documentation for each device class).",
+   "buyer": "Regulatory affairs head at a mid-size European device maker with legacy CE-marked products.",
+   "trigger": "The MDR transition deadline for a legacy device family.",
+   "kill_test": "Occupancy + segment viability",
+   "kill_reason": "Killed by occupancy and segment viability. Klaris (1M dollar pre-seed, February 2026) and a large field of regulatory consultancies and CER-writing vendors already work this exact deadline. The EU's proposed MDR/IVDR overhaul would extend or relax transition rules for some legacy devices, so the forcing deadline is softening, and the work ends once the backlog clears.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0717",
+   "date": "2026-12-16",
+   "status": "killed",
+   "summary": "Karta's mechanism pointed at newly arrived high-earning visa professionals (H-1B, O-1, L-1): a US credit card underwritten on the job offer, foreign credit history and assets instead of a US credit file.",
+   "source_pattern": "Karta (Miami): 50M dollar Series B led by Norwest (2026-12-09/11) after a 15M dollar Series A plus 125M dollar credit facility in June; reports a sevenfold rise in revenue run-rate over eight months (company-reported) and 130+ private-bank and wealth-manager partners. Mechanism: issue US credit cards to wealthy foreigners by underwriting against the assets they hold in the US instead of a US credit file, served through a WhatsApp concierge.",
+   "wedge": "Attempted: adjacent buyer. Karta sells to wealthy non-residents through private banks; new-arrival professionals reach banks through employers.",
+   "buyer": "A newly relocated professional in their first 90 days in the US.",
+   "trigger": "Arriving on a work visa with no US credit history.",
+   "kill_test": "AI-native gate + occupancy",
+   "kill_reason": "Killed by the AI-native gate and occupancy. Underwriting on income, offer letters and foreign bureau data is ordinary credit modelling, not frontier AI. Nova Credit's cross-border credit reports already feed major US issuers, and several newcomer-focused cards serve this buyer. Karta itself could add the segment with a policy change.",
+   "rubric_version": 3
+  },
+  {
+   "id": "ts-0718",
+   "date": "2026-12-16",
+   "status": "new",
+   "summary": "AI-native construction engineering and inspection (CE&I) firm for public infrastructure owners: hold the owner-side inspection contract on state DOT, toll-authority and transit projects, verify pay quantities from drone, LiDAR and e-ticket data, write the daily diaries, materials and Buy America acceptance records by machine, and let one licensed inspector oversee several projects. Enter by buying a small prequalified CE&I firm, then expand into all public-owner construction oversight.",
+   "source_pattern": "AI Clearing (Austin/Warsaw): 32M dollar Series B led by Future Energy Ventures (2026-12-15), with several of its largest infrastructure customers co-investing. Company reports roughly sevenfold US growth over two years and a training set of 50M+ objects from 2M+ acres (paid press release, company-reported). Mechanism: multimodal models compare drone, satellite and LiDAR captures with the design and schedule to produce an objective record of what has actually been built. Supporting cluster: Manifest (750M dollar AI-native law firm) bought an 18-attorney licensed boutique on 2026-12-02 to own the service instead of selling tools; Exodigo bought civil-engineering and construction-management firm V&A (July 2026); Solvera raised 6.3M dollars (Seedcamp, October 2026) to be an AI-native engineering firm; Scope AI raised 20M dollars (Index) for an AI-native data layer for field inspectors.",
+   "cross": {
+    "ai_signal": "Multimodal models can now turn drone and LiDAR captures plus haul tickets into measured quantities against plan, and read specifications and test reports well enough to draft the acceptance paperwork an inspector signs. Iowa DOT's construction manual already sets the record requirements for drone-measured pay quantities, and Michigan DOT accepts digital calculations for payment.",
+    "structural_signal": "State DOTs outsource inspection because they cannot staff it: Arizona DOT cites a shortage of qualified full-time staff, and Michigan and Florida each manage 300+ CEI contracts a year. Federal rules (23 CFR 172.9) bar cost-plus-percentage pricing, so CEI is bought on cost-plus-fixed-fee or lump sum, paying incumbents for inspector hours."
+   },
+   "wedge": "Three blocks. (1) Against AI Clearing: channel conflict plus licensing. Its paying customers, and co-investors in this round, are the developers and contractors whose work the owner's inspector checks and pays for; taking the owner-side seat means policing its own customers. CE&I is also bought through qualifications-based selection from prequalified, PE-licensed engineering firms, which is a second company rather than a feature. (2) Against incumbent CE&I consultants (WSP, AECOM, HNTB, STV, Consor and hundreds of regional firms): innovator's dilemma. They are paid on cost-plus-fixed-fee for inspector hours, so automating inspection shrinks their own billable base; they buy AI for asset inspection (Consor bought ConeLabs) but have no reason to cut construction-phase staffing. (3) The crossable part: Exodigo now owns a construction-management firm and could move here, so the lead is a few quarters of execution plus prequalification, not a wall.",
+   "buyer": "State DOT district construction engineer or toll/transit authority construction director who has an unstaffed project and must procure a CEI consultant.",
+   "trigger": "A CEI solicitation for a project the agency cannot staff, especially the IIJA-funded wave of 2026-2028 lettings; Florida and Michigan alone let 300+ such contracts a year.",
+   "expansion": "Beachhead: CEI on mid-size highway and bridge projects in two or three DOTs that already accept drone and digital pay quantities (Iowa, Michigan, Florida). Then lump-sum CEI bids, where machine efficiency becomes margin rather than lost hours. Then the wider owner-side construction-oversight market: transit, airports, water utilities facing lead-pipe replacement deadlines, broadband and private owners' representatives. Transportation CEI alone is a multi-billion-dollar annual consulting pool (a cited state-of-practice median puts CEI at about 2% of state highway funding), and owner-side construction management across all public infrastructure is several times that. The verified-quantity dataset then supports a later product: independent pay verification sold to owners and lenders as software.",
+   "kill_attempts_survived": 3,
+   "kill_check": {
+    "config_change": "Survives, narrowly. AI Clearing cannot take the owner's seat without policing its own contractor customers and becoming a prequalified engineering firm. Incumbent CEI firms can buy the tools but are paid for hours. Exodigo (which bought V&A) is the most credible entrant, so wedge durability is a 3.",
+    "occupancy": "Survives. Searches found tools sold to inspectors (Scope AI, Opusense and InspectMind, both YC), incumbents buying AI asset-inspection startups (Consor/ConeLabs), and AI-native engineering firms in other disciplines (Solvera in MEP, Exodigo in subsurface). No AI-native firm holding construction-phase CEI contracts was found. Caveat: state-level CEI award lists were not searched.",
+    "segment_viability": "Survives. Buyers are public and reachable: CEI solicitations are posted by every DOT, and districts meet at AASHTO and ARTBA events and state ACEC chapters. The first ten contracts come by acquiring a small prequalified regional CEI firm (the Manifest move) and bidding as that firm. The 1bn dollar path relies on expanding to all public-owner construction oversight and on lump-sum pricing."
+   },
+   "scores": {
+    "wedge_durability": 3,
+    "pattern_strength": 3,
+    "market_venture_scale": 4,
+    "defensibility": 3,
+    "yc_fit": 4,
+    "founder_fit": 4,
+    "composite": 3.5
+   },
+   "biggest_risk": "DOT procurement rewards past performance and key-personnel resumes, and cost-plus pricing hands efficiency back to the agency, so the firm could end up as a slightly cheaper inspection shop with software costs, unless enough agencies move to lump-sum or per-project pricing.",
+   "brief": "ideas/briefs/0038-ai-native-construction-inspection-firm.md",
+   "rubric_version": 3
   }
  ]
 }
